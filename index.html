@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>前田 健太｜iPhone アプリ開発者</title>
-<meta name="description" content="iPhone アプリ開発者、前田健太のサイトです。暮らしの小さな困りごとを、使いやすいアプリにしています。App Store で 4 本のアプリを公開中。">
-<meta property="og:title" content="前田 健太｜iPhone アプリ開発者">
-<meta property="og:description" content="暮らしの小さな困りごとを、使いやすいアプリに。App Store で 4 本のアプリを公開中。">
+<title>前田 健太｜モバイルアプリエンジニア（Flutter / iOS・AI 駆動開発）</title>
+<meta name="description" content="長崎県佐世保市在住のモバイルアプリエンジニア、前田健太のサイトです。Flutter と iOS のアプリを、AI 駆動開発で企画から公開・改善まで一人で通します。業務委託・開発のご相談を受け付けています。">
+<meta property="og:title" content="前田 健太｜モバイルアプリエンジニア（Flutter / iOS・AI 駆動開発）">
+<meta property="og:description" content="速く作って、不良品は出さない。Flutter と iOS のアプリを、企画から公開・改善まで一人で通します。">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"前田 健太","jobTitle":"iPhone アプリ開発者","sameAs":["https://github.com/KentaMaeda0916","https://note.com/papa_dougubako"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"前田 健太","jobTitle":"モバイルアプリエンジニア","address":{"@type":"PostalAddress","addressLocality":"佐世保市","addressRegion":"長崎県","addressCountry":"JP"},"knowsAbout":["Flutter","Swift","SwiftUI","AI 駆動開発"],"sameAs":["https://github.com/KentaMaeda0916","https://note.com/humble_sheep7333"]}</script>
 <meta name="theme-color" content="#f6f6f3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121418" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -342,7 +342,7 @@ section { padding: clamp(80px, 11vw, 152px) 0; padding: round(nearest, clamp(80p
 .career-bar .qa { background: var(--navy-soft); color: var(--ink); }
 .career-bar .dev { background: var(--navy); color: var(--on-navy); }
 .career-years { position: relative; display: flex; justify-content: space-between; font-family: var(--latin); font-weight: 700; font-size: 13px; color: var(--muted); }
-.career-years span:nth-child(2) { position: absolute; left: calc(7 / 13 * 100%); transform: translateX(-50%); }
+.career-years span:nth-child(2) { position: absolute; left: calc(8 / 13 * 100%); transform: translateX(-50%); }
 .strengths { margin: 40px 0 0; padding: 0; list-style: none; display: grid; gap: 24px; }
 .strengths li { padding-left: 24px; border-left: 2px solid var(--navy); }
 .strengths strong { display: block; font-weight: 600; margin-bottom: 0; }
@@ -702,6 +702,8 @@ footer { background: var(--bg); }
 .sec-label::before { top: 50%; }
 .avatar { display: block; width: 128px; height: 128px; margin: 0 0 24px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 1px var(--line), 0 16px 32px -24px rgba(27, 42, 65, .4); }
 @media (max-width: 640px) { .avatar { width: 96px; height: 96px; margin-bottom: 16px; } }
+@media (max-width: 480px) { .site-head .nav-wide { display: none; } }
+.work-style { margin: clamp(48px, 6vw, 72px) 0 0; padding-top: 32px; border-top: 1px solid var(--line); color: var(--ink); font-size: 16px; }
 .brand { display: inline-flex; align-items: center; gap: 16px; }
 .brand img { width: 40px; height: 40px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 1px var(--line); }
 @media (max-width: 640px) { .brand { gap: 8px; font-size: 16px !important; letter-spacing: .04em !important; } .brand img { width: 32px; height: 32px; } }
@@ -709,13 +711,14 @@ footer { background: var(--bg); }
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-<a class="skip" href="#works">本文へ移動</a>
+<a class="skip" href="#services">本文へ移動</a>
 
 <header class="site-head" id="top">
   <div class="wrap">
     <a class="brand" href="#top"><img src="assets/avatar.jpg" width="40" height="40" alt="">前田 健太</a>
     <nav aria-label="ページ内の移動">
       <ul>
+        <li class="nav-wide"><a href="#services">できること</a></li>
         <li><a href="#works">作品</a></li>
         <li><a href="#about">経歴</a></li>
         <li><a class="nav-cta" href="#contact">ご連絡</a></li>
@@ -735,10 +738,10 @@ footer { background: var(--bg); }
       <figure class="screen hv" data-app="habitstack"><img src="screens/habit-today.jpg" width="600" height="1165" alt=""></figure>
     </div>
     <figure class="win win-r" aria-hidden="true"><img src="screens/imananosai-date.jpg" width="600" height="1254" alt="" loading="lazy"></figure>
-    <h1 id="hero-title" class="tags"><span class="ln"><span style="--d:0">暮らしの</span></span><span class="ln"><span style="--d:1">小さな困りごとを、</span></span><span class="ln"><span style="--d:2">使いやすいアプリに。</span></span></h1>
+    <h1 id="hero-title" class="tags"><span class="ln"><span style="--d:0">速く作って、</span></span><span class="ln"><span style="--d:1">不良品は</span></span><span class="ln"><span style="--d:2">出さない。</span></span></h1>
   </div>
   <div class="wrap hero-foot">
-    <p class="hero-lead">iPhone アプリ開発者、前田健太です。<br>自分や家族の「ちょっと面倒」を、<br>誰でも迷わず使える <span class="nw">iPhone アプリ</span>にしています。</p>
+    <p class="hero-lead">モバイルアプリエンジニアの前田健太です。<br>AI 駆動開発の速さと、品質保証出身の目で、<br><span class="nw">Flutter と iOS</span> のアプリを企画から公開・改善まで一人で担当します。</p>
     <div class="hero-pick">
       <ul class="app-row" aria-label="公開中のアプリ">
         <li><a href="#dropcal" data-app="dropcal" aria-current="true"><img src="assets/dropcal-icon.jpg" width="48" height="48" alt="Dropcal"></a></li>
@@ -746,16 +749,31 @@ footer { background: var(--bg); }
         <li><a href="#imananosai" data-app="imananosai"><img src="assets/imananosai-icon.jpg" width="48" height="48" alt="いま何歳？"></a></li>
         <li><a href="#habitstack" data-app="habitstack"><img src="assets/habit-icon.jpg" width="48" height="48" alt="Habit Stack"></a></li>
       </ul>
-      <a class="btn btn-primary" href="#works">作品を見る<svg class="ci" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 14h11M14.5 9.5 19 14l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="btn btn-primary" href="#contact">お仕事のご相談<svg class="ci" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 14h11M14.5 9.5 19 14l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </div>
 </section>
 
 
+<section class="values" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="services-title" class="sec-label"><span class="en" lang="en" aria-hidden="true">Services</span><span class="sr-only">お手伝いできること</span></h2>
+    </div>
+    <ul class="value-list">
+      <li><span class="mark"></span><h3>モバイルアプリの開発</h3><p>Flutter（実務4年）と Swift / SwiftUI で、iPhone・Android・Mac のアプリをつくります。新規開発も、既存アプリの改修や画面のリニューアルも承ります。</p></li>
+      <li><span class="mark"></span><h3>企画から公開・改善まで、一人で</h3><p>0→1 の立ち上げから、App Store への申請、公開後に数字を見て改善するところまで担当できます。必要なら、サーバー（Rails）への API の追加も自分で行います。</p></li>
+      <li><span class="mark"></span><h3>AI 駆動開発の体制づくり</h3><p>Claude Code で「Issue を渡せば実装・テスト・レビュー・PR まで進む」流れを自作し、5〜10 の作業を並行して回しています。AI に任せるほど、人が見るべき所を先に決めておくことが品質を左右します。チームへの導入もお手伝いします。</p></li>
+      <li><span class="mark"></span><h3>業務のアプリ化・効率化のご相談</h3><p>長崎・佐世保の会社やお店の「ここが面倒」を、アプリや仕組みで減らします。何をつくるかが決まっていなくても大丈夫です。まずはお話を聞かせてください。</p></li>
+    </ul>
+    <p class="work-style">長崎県佐世保市在住。フルリモートで、平日の日中を中心に稼働します（年に数回の出張は可）。</p>
+  </div>
+</section>
+
 <section id="works" aria-labelledby="works-title">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="works-title" class="sec-label"><span class="en" lang="en" aria-hidden="true">Works</span><span class="sr-only">つくったアプリ</span></h2>
+      <h2 id="works-title" class="sec-label"><span class="en" lang="en" aria-hidden="true">Works</span><span class="sr-only">個人でつくったアプリ</span></h2>
     </div>
 
     <article class="work" id="dropcal">
@@ -868,7 +886,7 @@ footer { background: var(--bg); }
     </div>
     <ul class="value-list">
       <li><span class="mark"></span><h3>手間を、ひとつ減らす。</h3><p>新しい使い方を覚えてもらうのではなく、いつもの手順からひとつ手間を取り除く。説明がなくても迷わない画面を目指しています。</p></li>
-      <li><span class="mark"></span><h3>大切なデータは、手元に。</h3><p>予定も、家族の情報も、お金の記録も、開発者のサーバーには送りません。iPhone と Apple のサービスの中だけで完結するように作っています。</p></li>
+      <li><span class="mark"></span><h3>大切なデータは、手元に。</h3><p>自分のアプリでは、予定も、家族の情報も、お金の記録も、開発者のサーバーには送りません。iPhone と Apple のサービスの中だけで完結するように作っています。</p></li>
     </ul>
   </div>
 </section>
@@ -887,22 +905,23 @@ footer { background: var(--bg); }
     </div>
     <div>
       <div class="prose">
-        <p>工業高校を卒業したあと、自動車部品の会社で品質保証の仕事に7年就きました。製品の不具合を見つけ、二度と起きない仕組みを考える仕事です。</p>
-        <p>そのあと独学でプログラミングを学び、2020年から <span class="nw">スマホアプリの開発者として</span>働いています。いまは<span class="nw">会社員として</span>自宅からアプリ開発の仕事をしながら、休日に自分のアプリを作り続けています。</p>
+        <p>工業高校を卒業したあと、自動車部品の会社で品質保証の仕事に8年就きました。製品の不具合を見つけ、二度と起きない仕組みを考える仕事です。</p>
+        <p>そのあと独学でプログラミングを学び、2021年から <span class="nw">スマホアプリの開発者として</span>働いています。2023年からはフルリモートで自社アプリの開発に携わり、2027年からはフリーランスとして、<span class="nw">長崎県佐世保市から</span>お仕事をお受けします。仕事の外でも、自分のアプリを作り続けています。</p>
       </div>
-      <div class="career-bar" role="img" aria-label="2013年から2020年まで品質保証、2020年から2026年までアプリ開発">
-        <span class="qa" style="flex: 7">品質保証</span><span class="dev" style="flex: 6">アプリ開発</span>
+      <div class="career-bar" role="img" aria-label="2013年から2021年まで品質保証、2021年から2026年までアプリ開発">
+        <span class="qa" style="flex: 8">品質保証</span><span class="dev" style="flex: 5">アプリ開発</span>
       </div>
-      <div class="career-years" aria-hidden="true"><span>2013</span><span>2020</span><span>2026</span></div>
+      <div class="career-years" aria-hidden="true"><span>2013</span><span>2021</span><span>2026</span></div>
       <ul class="strengths" aria-label="得意なこと">
         <li><strong>困りごとから公開まで、一人でつくる</strong><span>不便の種を見つけるところから、画面の設計、App Store への公開、公開後の改良までを一人で行っています。</span></li>
+        <li><strong>AI に任せる範囲を、仕組みで広げる</strong><span>開発のルール・レビューの観点・プロダクトの目的を言葉にして AI に渡し、最後の判断と動作の確認は自分で行います。</span></li>
         <li><strong>iPhone と Mac の両方に対応する</strong><span>個人のアプリは Apple の開発言語<span class="nw">（Swift と SwiftUI）</span>でつくり、iPhone でも Mac でも同じように使えるようにしています。</span></li>
         <li><strong>Android のアプリもつくれる</strong><span>仕事では <span class="nw">Flutter</span> を使い、iPhone と Android の両方で動くアプリを開発しています。</span></li>
       </ul>
       <ol class="history">
         <li><span class="yr">2013年3月</span><div><strong>工業高校を卒業</strong></div></li>
-        <li><span class="yr">2013年4月</span><div><strong>自動車部品メーカーに入社</strong></div></li>
-        <li><span class="yr">2020年</span><div><strong>アプリ開発の会社へ転職</strong><span>独学でプログラミングを学び、<span class="nw">はじめての個人アプリ</span>を作る</span></div></li>
+        <li><span class="yr">2013年8月</span><div><strong>自動車部品メーカーに入社</strong></div></li>
+        <li><span class="yr">2021年</span><div><strong>アプリ開発の会社へ転職</strong><span>独学でプログラミングを学び、<span class="nw">はじめての個人アプリ</span>を作る</span></div></li>
         <li><span class="yr">2023年</span><div><strong>自社のアプリを開発・運営する会社へ</strong></div></li>
         <li><span class="yr">2025年</span><div><strong>個人のアプリを公開</strong><span>習慣づくりのアプリ「Habit Stack」</span></div></li>
         <li><span class="yr">2026年</span><div><strong>個人のアプリを3本公開</strong><span>「Dropcal」「いま何歳？」「つきいち」</span></div></li>
@@ -917,9 +936,9 @@ footer { background: var(--bg); }
       <p class="sec-label" aria-hidden="true"><span class="en" lang="en">Contact</span></p>
     </div>
     <div class="cta-card">
-      <h2 id="contact-title">ご感想も、<span class="nw">採用のご相談も、</span><br>メールでどうぞ。</h2>
+      <h2 id="contact-title">お仕事のご相談も、<br><span class="nw">アプリのご感想も、</span><br>メールでどうぞ。</h2>
       <div class="cta-box">
-        <a class="btn btn-primary" href="mailto:maeken.apps@gmail.com?subject=%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E8%A6%8B%E3%81%A6%E3%81%AE%E3%81%94%E9%80%A3%E7%B5%A1">maeken.apps@gmail.com<svg class="ci" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 14h11M14.5 9.5 19 14l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn btn-primary" href="mailto:maedakenta0216@gmail.com?subject=%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E8%A6%8B%E3%81%A6%E3%81%AE%E3%81%94%E9%80%A3%E7%B5%A1">maedakenta0216@gmail.com<svg class="ci" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 14h11M14.5 9.5 19 14l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
     </div>
   </div>
@@ -929,7 +948,7 @@ footer { background: var(--bg); }
 <footer>
   <div class="wrap">
     <p><span class="copy">©</span> <span id="y">2026</span> 前田 健太</p>
-    <ul class="foot-links"><li><a href="https://note.com/papa_dougubako" target="_blank" rel="noopener">note<span class="sr-only">（新しいタブで開きます）</span></a></li><li><a href="https://github.com/KentaMaeda0916" target="_blank" rel="noopener">GitHub<span class="sr-only">（新しいタブで開きます）</span></a></li></ul>
+    <ul class="foot-links"><li><a href="https://note.com/humble_sheep7333" target="_blank" rel="noopener">note<span class="sr-only">（新しいタブで開きます）</span></a></li><li><a href="https://github.com/KentaMaeda0916" target="_blank" rel="noopener">GitHub<span class="sr-only">（新しいタブで開きます）</span></a></li></ul>
   </div>
 </footer>
 
@@ -971,7 +990,7 @@ footer { background: var(--bg); }
   const mail = document.querySelector('.contact .btn-primary');
   mail.addEventListener('click', () => {
     if (!navigator.clipboard) return;
-    navigator.clipboard.writeText('maeken.apps@gmail.com').then(() => {
+    navigator.clipboard.writeText('maedakenta0216@gmail.com').then(() => {
       mail.classList.add('copied');
       setTimeout(() => mail.classList.remove('copied'), 2400);
     }).catch(() => {});
